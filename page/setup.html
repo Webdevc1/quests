@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect a phone</title>
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<style>
+header{padding-left:max(18px,calc((100vw - 980px)/2 + 16px))}main{max-width:980px;padding-bottom:40px}.cols{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start;margin-top:26px}@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+#qr{background:#fff;border-radius:18px;padding:18px;display:block;width:100%;aspect-ratio:1}#qr path{fill:#04141d}.who2{padding:16px 0;border-bottom:1px solid #0f3041}.who2 .row{display:flex;align-items:center;gap:12px}.who2 .row b{flex:1;font-size:19px}
+.dev{display:flex;gap:10px;align-items:center;color:var(--soft);font-size:15px}.dev span{flex:1}ol{padding-left:22px}li{margin:8px 0}code{background:#0f3041;border-radius:7px;padding:2px 7px}body{padding-bottom:0}form{display:flex;gap:10px;margin-top:18px}
+</style>
+</head>
+<body>
+<header><h1>Quests on every phone</h1><p class="sub">Each person has their own quests. The family only sees how many are done.</p></header>
+<main><div class="cols"><section><div id="people"></div><form id="new"><input id="name" maxlength="40" placeholder="Add someone, like Mom" aria-label="Name" required autocomplete="off"><button class="b">Add</button></form></section><section id="side"></section></div></main>
+<script type="module" src="setup.js"></script>
+</body>
+</html>

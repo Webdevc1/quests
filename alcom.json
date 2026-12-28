@@ -1,0 +1,11 @@
+{
+  "app": "Quests",
+  "run": "alcom_orders.py",
+  "tools": [
+    { "name": "quests_left", "about": "What is left of his daily quests and side quests today.", "say": ["(?:what(?:'s| is| are)?|how many) (?:my )?(?:quests?|quest)(?: are| is)?(?: left| open)?(?: today| for today)?", "what(?:'s| is) left(?: for)?(?: to do)? today", "(?:read|show)(?: me)? my quests"] },
+    { "name": "quest_progress", "about": "Count progress on one of his daily quests, or mark it done.", "args": { "quest": "which quest", "amount": "a number, or 'done'" }, "need": ["quest"],
+      "say": ["i(?:'ve| have)? (?:solved|did|done) (?<amount>\\d+|one|two|three|four|five|another|a) (?:more )?(?<quest>dsa|problems?|leetcode)(?: problems?)?", "(?:mark|set) (?:my )?(?<quest>.+?)(?: quest)? (?:as )?(?<amount>done|finished|complete)", "add (?<amount>\\d+) (?:minutes? )?(?:to|of) (?:my )?(?<quest>.+)", "i(?:'m| am) done with (?:my |the )?(?<quest>workout|dsa|project work|recording)"] },
+    { "name": "side_quest", "about": "Add a side quest: something to do on a day, maybe at a time.", "args": { "title": "what", "day": "today, tomorrow or YYYY-MM-DD", "time": "HH:MM, 24 hours, if said" }, "need": ["title"],
+      "say": ["(?:add|new|make) (?:a )?side quest:? (?<title>.+?)(?: (?<day>today|tomorrow))?"] }
+  ]
+}
